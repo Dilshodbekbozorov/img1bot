@@ -1,0 +1,22 @@
+{
+  "name": "pollinations-telegram-bot",
+  "version": "1.0.0",
+  "description": "Pollinations AI orqali rasm generatsiya qiluvchi Telegram Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --no-network-family-autoselection index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "pollinations",
+    "ai",
+    "image-generation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
